@@ -1,0 +1,10 @@
+{
+  "name": "سامانه اسکن و مدیریت بارکد",
+  "description": "سامانه آفلاین اسکن، ثبت، برچسب‌گذاری و مدیریت بارکد کالاها با پشتیبانی از طول بارکد سفارشی و خروجی اکسل",
+  "requestFramePermissions": [
+    "camera"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
